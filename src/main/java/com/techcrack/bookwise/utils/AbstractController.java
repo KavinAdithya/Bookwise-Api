@@ -1,12 +1,12 @@
 package com.techcrack.bookwise.utils;
 
-import com.techcrack.bookwise.abstractions.CurrentUserService;
+import com.techcrack.bookwise.applicationServices.jwt.abstraction.CurrentUserService;
 
 /**
  * IMPORTANT: Always use in controller layer only.
  * @param <L> Logger Type
  * @param <S> Service Type
- * @param <M> Helper Type
+ * @param <M> Mapper Type
  */
 public class AbstractController<L, S, M> extends AbstractLogger<L>{
     protected final M mapper;
